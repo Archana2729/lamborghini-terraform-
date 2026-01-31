@@ -1,0 +1,49 @@
+{
+  "version": 4,
+  "terraform_version": "1.14.3",
+  "serial": 37,
+  "lineage": "51f21d7c-8f3b-af77-4d13-2ad6d20d275e",
+  "outputs": {},
+  "resources": [
+    {
+      "mode": "managed",
+      "type": "aws_ebs_volume",
+      "name": "new_ebs",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "arn": "arn:aws:ec2:us-east-1:044712899458:volume/vol-00495d847b8c56384",
+            "availability_zone": "us-east-1f",
+            "create_time": "2026-01-21T05:00:30Z",
+            "encrypted": false,
+            "final_snapshot": false,
+            "id": "vol-00495d847b8c56384",
+            "iops": 3000,
+            "kms_key_id": "",
+            "multi_attach_enabled": false,
+            "outpost_arn": "",
+            "region": "us-east-1",
+            "size": 1,
+            "snapshot_id": "",
+            "tags": {
+              "Name": "newebs"
+            },
+            "tags_all": {
+              "Name": "newebs"
+            },
+            "throughput": 125,
+            "timeouts": null,
+            "type": "gp3",
+            "volume_initialization_rate": 0
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjozMDAwMDAwMDAwMDAsImRlbGV0ZSI6NjAwMDAwMDAwMDAwLCJ1cGRhdGUiOjMwMDAwMDAwMDAwMH19"
+        }
+      ]
+    }
+  ],
+  "check_results": null
+}
